@@ -1,0 +1,23 @@
+Name: Obi-Wan Kenobi
+
+Species: Human
+
+Homeworld: Stewjon
+
+Master: Qui-Gon Jinn
+
+Padawan: Anakin Skywalker
+
+Affiliation:
+Jedi Order
+
+Weapon:
+Blue Lightsaber
+
+Obi-Wan Kenobi was one of the greatest Jedi Masters of the Galactic Republic.
+
+He fought in the Clone Wars.
+
+He later trained Luke Skywalker after the fall of the Jedi Order.
+
+He defeated Anakin Skywalker on Mustafar.
